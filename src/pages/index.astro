@@ -26,7 +26,6 @@ const structuredData = {
       url: home,
       image: new URL(url('/og-image.png'), Astro.site).href,
       slogan: site.strapline,
-      priceRange: `£${site.price} per hour`,
       founder: { '@type': 'Person', name: site.owner },
       areaServed: { '@type': 'City', name: site.locality },
       address: {
@@ -38,14 +37,12 @@ const structuredData = {
       ...(site.emailConfirmed ? { email: site.email } : {}),
       makesOffer: {
         '@type': 'Offer',
-        name: 'One-to-one maths mentoring',
-        description: 'Foundational maths and Key Stage 3 (Years 7, 8 and 9) support, in person in Stockport.',
-        priceSpecification: {
-          '@type': 'UnitPriceSpecification',
-          price: site.price,
-          priceCurrency: 'GBP',
-          unitCode: 'HUR',
-          unitText: 'hour',
+        itemOffered: {
+          '@type': 'Service',
+          name: 'One-to-one maths mentoring',
+          serviceType: 'Maths tutoring',
+          description:
+            'Patient one-to-one support for children who’ve lost confidence in maths, from Year 5 to GCSE, in person in Stockport.',
         },
       },
     },

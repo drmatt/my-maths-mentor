@@ -12,13 +12,12 @@ export const site = {
    */
   draft: true,
 
-  title: 'My Maths Mentor | Maths Confidence & KS3 Support in Stockport',
+  title: 'My Maths Mentor | Maths Confidence from Year 5 to GCSE in Stockport',
   description:
-    'Patient, personal maths mentoring in Stockport with Emma Ryan. Building maths confidence and strong foundations for Years 7–9 and home-educated children. £40 per hour.',
+    'Patient, one-to-one maths mentoring in Stockport with Emma Ryan, for children who’ve lost confidence in maths. Years 5 to 11, including GCSE, and home education.',
   strapline: 'Confidence counts.',
 
   owner: 'Emma Ryan',
-  price: 40,
   locality: 'Stockport',
   region: 'Greater Manchester',
 

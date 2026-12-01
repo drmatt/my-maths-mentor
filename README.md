@@ -77,6 +77,10 @@ Confirmed on 25 November 2026: the wording, design (palette, fonts, strapline �
 text wordmark are approved; the landmark illustrations stay; parents can stay or drop off; concerns go to Emma, who
 has safeguarding training through the FE lecturing role; enquiries that don't lead to sessions are deleted after 6 months.
 
+Confirmed on 27 November 2026: sessions cover Years 5 to 11, including GCSE. The focus is children who've lost
+confidence or find maths hard going, rather than top-grade exam coaching, and the site says so gently (the "Who I help"
+note and the GCSE FAQ). A-level isn't offered. The price is no longer shown on the site.
+
 Still to do before setting `draft: false` (each one is a “To confirm” note on the site):
 
 - [ ] Set up `emma@mymathsmentor.co.uk`, then set `emailConfirmed: true` in `src/site.config.ts`
@@ -94,6 +98,7 @@ Left off the site for now, by choice. Add them when they're in place:
 - DBS check (none yet). Only publish it once the certificate is through.
 - Insurance (not arranged yet)
 - Cancellation policy (agreed with each family directly)
+- Price (removed from the site on 27 November 2026)
 
 ## Notes
 

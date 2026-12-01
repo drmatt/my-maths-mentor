@@ -5,8 +5,8 @@ export const faqs = [
     a: 'Not at all. We start from wherever your child is now and build up from there.',
   },
   {
-    q: 'Do you offer GCSE or A-level tutoring?',
-    a: 'No. My Maths Mentor specialises in foundational maths and Years 7, 8 and 9 (Key Stage 3). I don’t provide GCSE or A-level exam tutoring, including GCSE Foundation.',
+    q: 'Do you offer GCSE tutoring?',
+    a: 'Yes. GCSE sessions focus on secure understanding and steady confidence, and suit students who find maths hard going or feel anxious about exams. If your child is already doing well and wants to stretch for the very top grades, a specialist exam tutor may suit them better. I don’t offer A-level tutoring.',
   },
   {
     q: 'Can you help home-educated children?',

@@ -653,18 +653,6 @@ code {
   margin-block: 2.25rem 2rem;
 }
 
-.price-note {
-  margin: 0;
-  font-family: var(--font-head);
-  font-size: 1.2rem;
-  font-weight: 500;
-}
-
-.price-note strong {
-  font-size: 1.6rem;
-  font-weight: 600;
-}
-
 .tags {
   display: flex;
   flex-wrap: wrap;
@@ -1245,7 +1233,7 @@ code {
 
 /* ---------- Sessions ---------- */
 
-.price-card {
+.session-card {
   padding: clamp(2rem, 4vw, 2.75rem);
   border: 2px solid var(--teal);
   border-radius: var(--radius-lg);
@@ -1253,24 +1241,9 @@ code {
   box-shadow: 10px 10px 0 var(--sun);
 }
 
-.price {
-  display: flex;
-  align-items: baseline;
-  gap: 0.6rem;
-  margin: 0 0 1.5rem;
-  font-family: var(--font-head);
-}
-
-.price__amount {
-  font-size: clamp(3.75rem, 5vw + 1rem, 5rem);
-  font-weight: 600;
-  line-height: 0.9;
-  letter-spacing: -0.03em;
-}
-
-.price__unit {
-  font-size: 1.35rem;
-  font-weight: 500;
+.session-card__title {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.6rem, 1.5vw + 1rem, 2rem);
 }
 
 .ticks {

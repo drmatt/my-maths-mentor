@@ -7,7 +7,7 @@ const included = [
   `In person at Emma’s home in ${site.locality}`,
   'Daytime availability',
   'Home-educated children welcome',
-  'Foundational maths and Years 7, 8 & 9',
+  'Years 5 to 11, including GCSE',
 ];
 ---
 
@@ -15,7 +15,7 @@ const included = [
   <div class="container split split--center">
     <div data-reveal>
       <span class="kicker">Maths at your pace, not everyone else’s</span>
-      <h2 id="sessions-title">Sessions and pricing</h2>
+      <h2 id="sessions-title">One-to-one sessions</h2>
       <p>
         Every session is one-to-one and planned around your child: what they already understand, what they find tricky
         and the pace that suits them.
@@ -25,8 +25,8 @@ const included = [
         children and children who aren’t currently attending school.
       </p>
     </div>
-    <div class="price-card" data-reveal style="--rd:.1s">
-      <p class="price"><span class="price__amount">£{site.price}</span><span class="price__unit">per hour</span></p>
+    <div class="session-card" data-reveal style="--rd:.1s">
+      <h3 class="session-card__title">What to expect</h3>
       <ul class="ticks">
         {
           included.map((item) => (
