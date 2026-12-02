@@ -48,4 +48,3 @@ if ('IntersectionObserver' in window) {
   revealables.forEach((el) => el.classList.add('is-visible'));
 }
 
-import './enquiry';

@@ -22,7 +22,7 @@ Then open <http://localhost:4321>. `npm run build` writes the finished site to `
 
 | What | Where |
 | --- | --- |
-| Business details, email, Formspree ID, draft switch | `src/site.config.ts` |
+| Business details, email, draft switch | `src/site.config.ts` |
 | Home page sections (copy lives here) | `src/components/sections/` |
 | FAQs (also used for search-engine structured data) | `src/data/faqs.ts` |
 | Annotated Stockport sketches | `src/components/sketches/` |
@@ -38,7 +38,7 @@ While `draft: true` in `src/site.config.ts`:
 
 - every page has `noindex`, so search engines won't list a preview;
 - a banner says it's a draft preview;
-- anything unverified shows as a dashed **To confirm** note (email, form, safeguarding details, privacy details, photos).
+- anything unverified shows as a dashed **To confirm** note (email, privacy details).
 
 Setting `draft: false` makes the build **fail** while any To confirm note remains, so nothing unverified can go live
 by accident. Resolve each note (fill in the real detail and delete the `<ToConfirm>` block, or add the photo) first.
@@ -61,17 +61,8 @@ by accident. Resolve each note (fill in the real detail and delete the `<ToConfi
 
    `mymathsmentor.co.uk` belongs to someone else, so it isn't used anywhere.
 
-GitHub Pages has no server, which is fine for this site: the only dynamic part is the enquiry form, and Formspree
-handles that.
-
-## Connect the enquiry form
-
-1. Create a form at [formspree.io](https://formspree.io) that delivers to Emma's email address.
-2. Copy the form ID (the last part of `https://formspree.io/f/<id>`) into `formspreeId` in `src/site.config.ts`.
-3. Send a test enquiry from the live site and check it arrives.
-
-The form validates fields, shows clear error and success messages, includes a spam honeypot, and still works without
-JavaScript. It deliberately doesn't ask for a child's name, date of birth or medical details.
+GitHub Pages has no server, which is fine for this site: it's all static pages. Parents get in touch by email
+(there's no contact form, by choice).
 
 ## Launch checklist
 
@@ -86,14 +77,12 @@ note and the GCSE FAQ). A-level isn't offered. The price is no longer shown on t
 Still to do before setting `draft: false` (each one is a “To confirm” note on the site):
 
 - [ ] Set up `emma@mymathsmentor.com`, then set `emailConfirmed: true` in `src/site.config.ts`
-- [x] Create the Formspree form and add its ID to `src/site.config.ts` (`mgakgnna`, 2 December 2026)
-- [ ] Send a test enquiry from the live site and check it arrives
 - [x] Portrait of Emma added as `src/assets/photos/emma.jpg` (26 November 2026)
 - [ ] Privacy notice: check the ICO data protection fee (ICO self-assessment) and add the registration number if needed
 - [ ] Privacy notice: name the email provider once chosen
 - [ ] Privacy notice: add the date it takes effect
 - [x] Connect `mymathsmentor.com` to GitHub Pages (2 December 2026)
-- [ ] Set `draft: false`, build, push, then check on a phone, the form, the share preview, and submit
+- [ ] Set `draft: false`, build, push, then check on a phone, the email link, the share preview, and submit
       `https://mymathsmentor.com/sitemap.xml` in Google Search Console
 
 Left off the site for now, by choice. Add them when they're in place:
