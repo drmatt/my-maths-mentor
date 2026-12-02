@@ -26,8 +26,12 @@ const structuredData = {
       url: home,
       image: new URL(url('/og-image.png'), Astro.site).href,
       slogan: site.strapline,
-      founder: { '@type': 'Person', name: site.owner },
-      areaServed: { '@type': 'City', name: site.locality },
+      founder: { '@type': 'Person', name: site.owner, jobTitle: 'Maths tutor and mentor' },
+      areaServed: [
+        { '@type': 'City', name: site.locality },
+        { '@type': 'AdministrativeArea', name: site.region },
+      ],
+      knowsAbout: ['Maths tutoring', 'Key Stage 2 maths', 'Key Stage 3 maths', 'GCSE maths', 'Home education'],
       address: {
         '@type': 'PostalAddress',
         addressLocality: site.locality,
@@ -39,7 +43,7 @@ const structuredData = {
         '@type': 'Offer',
         itemOffered: {
           '@type': 'Service',
-          name: 'One-to-one maths mentoring',
+          name: 'One-to-one maths tutoring and mentoring',
           serviceType: 'Maths tutoring',
           description:
             'Patient one-to-one support for children who’ve lost confidence in maths, from Year 5 to GCSE, in person in Stockport.',

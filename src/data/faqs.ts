@@ -5,6 +5,10 @@ export const faqs = [
     a: 'Not at all. We start from wherever your child is now and build up from there.',
   },
   {
+    q: 'What’s the difference between a maths mentor and a maths tutor?',
+    a: 'Sessions cover the same maths a tutor would, one-to-one and in person in Stockport. The difference is the focus: as well as explaining the next topic, I help your child understand how to approach a problem, believe they can solve it and build the confidence to try the next one on their own.',
+  },
+  {
     q: 'Do you offer GCSE tutoring?',
     a: 'Yes. GCSE sessions focus on secure understanding and steady confidence, and suit students who find maths hard going or feel anxious about exams. If your child is already doing well and wants to stretch for the very top grades, a specialist exam tutor may suit them better. I don’t offer A-level tutoring.',
   },

@@ -5,9 +5,9 @@
 export const site = {
   name: 'My Maths Mentor',
 
-  title: 'My Maths Mentor | Maths Confidence from Year 5 to GCSE in Stockport',
+  title: 'Maths Tutor in Stockport | Year 5 to GCSE | My Maths Mentor',
   description:
-    'Patient, one-to-one maths mentoring in Stockport with Emma Ryan, for children who’ve lost confidence in maths. Years 5 to 11, including GCSE, and home education.',
+    'Friendly, patient one-to-one maths tutor in Stockport for children who’ve lost confidence in maths. Year 5 to GCSE, plus home-educated children. Emma Ryan.',
   strapline: 'Confidence counts.',
 
   owner: 'Emma Ryan',
