@@ -49,15 +49,17 @@ by accident. Resolve each note (fill in the real detail and delete the `<ToConfi
 2. In the repository, go to **Settings → Pages** and set **Source** to **GitHub Actions**.
 3. Every push to `main` builds and deploys the site. Until a custom domain is set it's at
    `https://<username>.github.io/<repository>/`; the workflow handles that sub-path automatically.
-4. **Custom domain.** In **Settings → Pages → Custom domain**, enter `mymathsmentor.co.uk`. At the domain registrar, add:
+4. **Custom domain.** The site's address is **`mymathsmentor.com`**, registered with Fasthosts (renews 27 February each
+   year). It's set in **Settings → Pages → Custom domain**, and the Fasthosts DNS has:
    - `A` records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-   - `AAAA` records for `@`: `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
-   - a `CNAME` record for `www` pointing to `<username>.github.io`
+   - optional `AAAA` records for `@`: `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
+   - a `CNAME` record for `www` pointing to `drmatt.github.io` (GitHub redirects `www` to the main address)
 
-   When GitHub has issued the certificate, tick **Enforce HTTPS**. It's also worth verifying the domain in your GitHub
-   account settings (Pages → Verified domains) so nobody else can claim it.
-5. **mymathsmentor.com.** GitHub Pages serves one custom domain per site, so set up a permanent (301) redirect from
-   the `.com` to `https://mymathsmentor.co.uk` using the `.com` registrar's domain forwarding.
+   Leave the `MX` and SPF `TXT` records alone: they run the domain's email. When GitHub has issued the certificate,
+   tick **Enforce HTTPS**. It's also worth verifying the domain in your GitHub account settings (Pages → Verified
+   domains) so nobody else can claim it.
+
+   `mymathsmentor.co.uk` belongs to someone else, so it isn't used anywhere.
 
 GitHub Pages has no server, which is fine for this site: the only dynamic part is the enquiry form, and Formspree
 handles that.
@@ -83,15 +85,16 @@ note and the GCSE FAQ). A-level isn't offered. The price is no longer shown on t
 
 Still to do before setting `draft: false` (each one is a “To confirm” note on the site):
 
-- [ ] Set up `emma@mymathsmentor.co.uk`, then set `emailConfirmed: true` in `src/site.config.ts`
-- [ ] Create the Formspree form and add its ID to `src/site.config.ts`, then send a test enquiry
+- [ ] Set up `emma@mymathsmentor.com`, then set `emailConfirmed: true` in `src/site.config.ts`
+- [x] Create the Formspree form and add its ID to `src/site.config.ts` (`mgakgnna`, 2 December 2026)
+- [ ] Send a test enquiry from the live site and check it arrives
 - [x] Portrait of Emma added as `src/assets/photos/emma.jpg` (26 November 2026)
 - [ ] Privacy notice: check the ICO data protection fee (ICO self-assessment) and add the registration number if needed
 - [ ] Privacy notice: name the email provider once chosen
 - [ ] Privacy notice: add the date it takes effect
-- [ ] Connect `mymathsmentor.co.uk` (see “Deploy to GitHub Pages”) and forward the `.com`
+- [x] Connect `mymathsmentor.com` to GitHub Pages (2 December 2026)
 - [ ] Set `draft: false`, build, push, then check on a phone, the form, the share preview, and submit
-      `https://mymathsmentor.co.uk/sitemap.xml` in Google Search Console
+      `https://mymathsmentor.com/sitemap.xml` in Google Search Console
 
 Left off the site for now, by choice. Add them when they're in place:
 

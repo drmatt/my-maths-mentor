@@ -22,11 +22,11 @@ export const site = {
   region: 'Greater Manchester',
 
   /** Proposed in the brief but not yet set up. Set emailConfirmed to true once it receives mail. */
-  email: 'emma@mymathsmentor.co.uk',
+  email: 'emma@mymathsmentor.com',
   emailConfirmed: false,
 
   /** Formspree form ID: the last part of https://formspree.io/f/<id>. Empty means the form isn't connected. */
-  formspreeId: '',
+  formspreeId: 'mgakgnna',
 } as const;
 
 export const formEndpoint = site.formspreeId ? `https://formspree.io/f/${site.formspreeId}` : '';
