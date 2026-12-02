@@ -47,7 +47,7 @@ svg text { font-family: Caveat; font-weight: 500; fill: #244B52; }
   <div class="mark">my <span>maths</span> mentor</div>
   <div class="strap">Confidence counts.</div>
   <h1>Helping children find their <span class="hl">confidence</span> in maths again.</h1>
-  <p class="meta">Maths mentoring in Stockport · <strong>Year 5 to GCSE</strong></p>
+  <p class="meta">Maths mentoring in Stockport · <strong>Year 3 to GCSE</strong></p>
 </div>
 <div class="art">
   <div class="tape" style="left:40px;transform:rotate(-6deg)"></div><div class="tape" style="right:40px;transform:rotate(5deg)"></div>

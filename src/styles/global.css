@@ -894,6 +894,21 @@ code {
   list-style: none;
 }
 
+/* Five cards: three on the top row and two below on wide screens. */
+@media (min-width: 64rem) {
+  .cards {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .card {
+    grid-column: span 2;
+  }
+
+  .card:nth-child(n + 4) {
+    grid-column: span 3;
+  }
+}
+
 .card {
   --accent: var(--sun);
   --tint: var(--sun-tint);

@@ -6,8 +6,13 @@ const groups = [
     icon: 'blocks',
   },
   {
+    title: 'Years 3 and 4',
+    text: 'Gentle support in the middle years of primary school, building secure number skills and confidence before small gaps start to grow.',
+    icon: 'seed',
+  },
+  {
     title: 'Years 5 to 11',
-    text: 'Patient support from the last years of primary school through to GCSE, for children who find maths hard going and want to feel more secure.',
+    text: 'Patient support from the end of primary school through to GCSE, for children who find maths hard going and want to feel more secure.',
     icon: 'years',
   },
   {
@@ -49,6 +54,14 @@ const groups = [
                   <rect x="38" y="10" width="12" height="40" rx="3" fill="#B5A5E4" />
                 </g>
               )}
+              {group.icon === 'seed' && (
+                <g stroke="#244B52" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+                  <path d="M28 50V26" fill="none" />
+                  <path d="M28 32C28 22 20 16 10 16C10 26 18 32 28 32Z" fill="#B5A5E4" />
+                  <path d="M28 26C28 16 36 8 46 8C46 18 38 26 28 26Z" fill="#F6CD58" />
+                  <path d="M16 50H40" fill="none" />
+                </g>
+              )}
               {group.icon === 'home' && (
                 <g stroke="#244B52" stroke-width="2.5" stroke-linejoin="round">
                   <circle cx="44" cy="12" r="7" fill="#F6CD58" />
@@ -77,7 +90,7 @@ const groups = [
         <circle cx="14" cy="8.5" r="1.6" fill="#244B52"></circle>
       </svg>
       <p>
-        My Maths Mentor is for children who’ve lost confidence in maths or find it a struggle, from Year 5 through to
+        My Maths Mentor is for children who’ve lost confidence in maths or find it a struggle, from Year 3 through to
         GCSE. I don’t offer A-level tutoring.
       </p>
     </div>

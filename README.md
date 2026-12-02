@@ -59,7 +59,7 @@ Confirmed on 25 November 2026: the wording, design (palette, fonts, strapline â€
 text wordmark are approved; the landmark illustrations stay; parents can stay or drop off; concerns go to Emma, who
 has safeguarding training through the FE lecturing role; enquiries that don't lead to sessions are deleted after 6 months.
 
-Confirmed on 27 November 2026: sessions cover Years 5 to 11, including GCSE. The focus is children who've lost
+Confirmed on 27 November 2026: sessions cover Years 5 to 11, including GCSE (extended to Years 3 and 4 on 2 December 2026). The focus is children who've lost
 confidence or find maths hard going, rather than top-grade exam coaching, and the site says so gently (the "Who I help"
 note and the GCSE FAQ). A-level isn't offered. The price is no longer shown on the site.
 
