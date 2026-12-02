@@ -9,7 +9,6 @@ import { site } from '../site.config';
 import { url } from '../lib/url';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import DraftBanner from '../components/DraftBanner.astro';
 
 interface Props {
   title?: string;
@@ -20,7 +19,7 @@ interface Props {
 const { title = site.title, description = site.description, noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const ogImage = new URL(url('/og-image.png'), Astro.site).href;
-const robots = site.draft || noindex ? 'noindex, nofollow' : 'index, follow';
+const robots = noindex ? 'noindex, nofollow' : 'index, follow';
 ---
 
 <!doctype html>
@@ -55,7 +54,6 @@ const robots = site.draft || noindex ? 'noindex, nofollow' : 'index, follow';
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
-    {site.draft && <DraftBanner />}
     <Header />
     <main id="main">
       <slot />

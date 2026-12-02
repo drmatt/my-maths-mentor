@@ -1,7 +1,6 @@
 ---
 import { Picture } from 'astro:assets';
 import { photo } from '../../lib/photos';
-import ToConfirm from '../ToConfirm.astro';
 
 const portrait = photo('emma');
 ---
@@ -30,7 +29,6 @@ const portrait = photo('emma');
           )
         }
       </figure>
-      {!portrait && <ToConfirm variant="tag">a relaxed portrait of Emma</ToConfirm>}
     </div>
     <div data-reveal style="--rd:.1s">
       <span class="kicker">Hello!</span>

@@ -1,6 +1,5 @@
 ---
 import { site } from '../../site.config';
-import ToConfirm from '../ToConfirm.astro';
 
 const mailto = `mailto:${site.email}?subject=${encodeURIComponent('Maths mentoring enquiry')}`;
 const prompts = [
@@ -24,13 +23,6 @@ const prompts = [
     <div class="contact-card" data-reveal style="--rd:.1s">
       <h3>Email me</h3>
       <p class="contact-card__email"><a href={mailto}>{site.email}</a></p>
-      {
-        !site.emailConfirmed && (
-          <ToConfirm>
-            <p>{site.email} is the proposed address. It hasn’t been set up yet, so mail to it won’t arrive.</p>
-          </ToConfirm>
-        )
-      }
       <p>It helps if you can tell me:</p>
       <ul class="ticks">
         {

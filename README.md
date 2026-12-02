@@ -1,10 +1,10 @@
 # My Maths Mentor website
 
 The marketing site for **My Maths Mentor**, Emma Ryan's maths mentoring service in Stockport. It's built from the
-website brief in wattl (`briefs/website-specification.md`, still a draft), with [Astro](https://astro.build) as a
+website brief in wattl (`briefs/website-specification.md`), with [Astro](https://astro.build) as a
 fast static site, and hosted on **GitHub Pages**.
 
-The site is in **draft mode** until the launch checklist below is done.
+The site is live at **https://mymathsmentor.com** (launched 2 December 2026).
 
 ## Run it locally
 
@@ -22,7 +22,7 @@ Then open <http://localhost:4321>. `npm run build` writes the finished site to `
 
 | What | Where |
 | --- | --- |
-| Business details, email, draft switch | `src/site.config.ts` |
+| Business details and email | `src/site.config.ts` |
 | Home page sections (copy lives here) | `src/components/sections/` |
 | FAQs (also used for search-engine structured data) | `src/data/faqs.ts` |
 | Annotated Stockport sketches | `src/components/sketches/` |
@@ -31,17 +31,6 @@ Then open <http://localhost:4321>. `npm run build` writes the finished site to `
 | Colours, fonts, layout | `src/styles/global.css` |
 | Social share image | `public/og-image.png` (regenerate with `npm run og`, needs Chrome) |
 | Deploy workflow | `.github/workflows/deploy.yml` |
-
-## Draft mode and “To confirm” notes
-
-While `draft: true` in `src/site.config.ts`:
-
-- every page has `noindex`, so search engines won't list a preview;
-- a banner says it's a draft preview;
-- anything unverified shows as a dashed **To confirm** note (email, privacy details).
-
-Setting `draft: false` makes the build **fail** while any To confirm note remains, so nothing unverified can go live
-by accident. Resolve each note (fill in the real detail and delete the `<ToConfirm>` block, or add the photo) first.
 
 ## Deploy to GitHub Pages
 
@@ -64,7 +53,7 @@ by accident. Resolve each note (fill in the real detail and delete the `<ToConfi
 GitHub Pages has no server, which is fine for this site: it's all static pages. Parents get in touch by email
 (there's no contact form, by choice).
 
-## Launch checklist
+## Decisions so far
 
 Confirmed on 25 November 2026: the wording, design (palette, fonts, strapline “Confidence counts.”) and the lowercase
 text wordmark are approved; the landmark illustrations stay; parents can stay or drop off; concerns go to Emma, who
@@ -74,16 +63,14 @@ Confirmed on 27 November 2026: sessions cover Years 5 to 11, including GCSE. The
 confidence or find maths hard going, rather than top-grade exam coaching, and the site says so gently (the "Who I help"
 note and the GCSE FAQ). A-level isn't offered. The price is no longer shown on the site.
 
-Still to do before setting `draft: false` (each one is a “To confirm” note on the site):
+Launched on 2 December 2026: `emma@mymathsmentor.com` is set up (Fasthosts email), the privacy notice names Fasthosts
+and is dated 2 December 2026, and email is the only contact method.
 
-- [ ] Set up `emma@mymathsmentor.com`, then set `emailConfirmed: true` in `src/site.config.ts`
-- [x] Portrait of Emma added as `src/assets/photos/emma.jpg` (26 November 2026)
-- [ ] Privacy notice: check the ICO data protection fee (ICO self-assessment) and add the registration number if needed
-- [ ] Privacy notice: name the email provider once chosen
-- [ ] Privacy notice: add the date it takes effect
-- [x] Connect `mymathsmentor.com` to GitHub Pages (2 December 2026)
-- [ ] Set `draft: false`, build, push, then check on a phone, the email link, the share preview, and submit
-      `https://mymathsmentor.com/sitemap.xml` in Google Search Console
+Still worth doing:
+
+- [ ] Check the ICO data protection fee with the ICO self-assessment. If Emma registers, add the registration number
+      to the privacy notice (`src/pages/privacy.astro`).
+- [ ] Submit `https://mymathsmentor.com/sitemap.xml` in Google Search Console.
 
 Left off the site for now, by choice. Add them when they're in place:
 

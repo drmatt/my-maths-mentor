@@ -34,7 +34,7 @@ const structuredData = {
         addressRegion: site.region,
         addressCountry: 'GB',
       },
-      ...(site.emailConfirmed ? { email: site.email } : {}),
+      email: site.email,
       makesOffer: {
         '@type': 'Offer',
         itemOffered: {

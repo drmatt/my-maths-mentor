@@ -1,6 +1,5 @@
 ---
 import Base from '../layouts/Base.astro';
-import ToConfirm from '../components/ToConfirm.astro';
 import { site } from '../site.config';
 import { url } from '../lib/url';
 ---
@@ -24,9 +23,6 @@ import { url } from '../lib/url';
       for the personal information described here. You can get in touch at{' '}
       <a href={`mailto:${site.email}`}>{site.email}</a>.
     </p>
-    <ToConfirm>
-      <p>Check whether My Maths Mentor needs to pay the ICO data protection fee, and add the registration number here if so.</p>
-    </ToConfirm>
 
     <h2>What we collect</h2>
     <p>
@@ -48,13 +44,13 @@ import { url } from '../lib/url';
     <h2>Who else handles it</h2>
     <ul>
       <li>
+        <strong>Fasthosts</strong> provides our email, so messages you send us are stored on its mail servers.
+      </li>
+      <li>
         <strong>GitHub Pages</strong> hosts this website. GitHub records visitors’ IP addresses for security purposes.
         See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.
       </li>
     </ul>
-    <ToConfirm>
-      <p>Name the email provider used for {site.email} once it’s set up.</p>
-    </ToConfirm>
 
     <h2>How long we keep it</h2>
     <p>Enquiries that don’t lead to sessions are deleted after 6 months.</p>
@@ -75,9 +71,7 @@ import { url } from '../lib/url';
       Office at <a href="https://ico.org.uk/">ico.org.uk</a>.
     </p>
 
-    <ToConfirm>
-      <p>Add the date this notice takes effect (the launch date), for example “This notice was last updated on …”.</p>
-    </ToConfirm>
+    <p>This notice was last updated on 2 December 2026.</p>
 
     <p><a href={url('/')}>Back to the home page</a></p>
   </div>

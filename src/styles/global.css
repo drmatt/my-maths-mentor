@@ -1,6 +1,6 @@
 /* ==========================================================================
    My Maths Mentor — global styles
-   Palette and type from the website brief (draft until approved).
+   Palette and type from the website brief.
    Text colours are paired for WCAG AA: teal text sits on cream or tints;
    full coral and lilac are used for shapes, not behind body text.
    ========================================================================== */
@@ -343,60 +343,6 @@ code {
   --btn-fg: var(--teal-ink);
   --btn-shadow: var(--coral);
   border-color: var(--sun);
-}
-
-/* ---------- Draft banner & "To confirm" notes ---------- */
-
-.draft-banner {
-  background: var(--teal-ink);
-  color: var(--cream);
-  font-size: 0.875rem;
-  text-align: center;
-  padding: 0.5rem var(--gutter);
-}
-
-.draft-banner strong {
-  color: var(--sun);
-}
-
-.to-confirm {
-  margin-block: 1.25rem;
-  padding: 0.8rem 1rem;
-  border: 2px dashed var(--coral-ink);
-  border-radius: 0.75rem;
-  background: #fff6f3;
-  color: var(--teal-ink);
-  font-family: var(--font-body);
-  font-size: 0.9375rem;
-  line-height: 1.5;
-}
-
-.to-confirm__label {
-  display: block;
-  margin-bottom: 0.15rem;
-  color: var(--coral-ink);
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.to-confirm > div > :last-child {
-  margin-bottom: 0;
-}
-
-.to-confirm--tag {
-  display: inline-block;
-  margin: 0;
-  padding: 0.3rem 0.65rem;
-  border-width: 1.5px;
-  border-radius: 999px;
-  font-size: 0.8125rem;
-}
-
-.to-confirm--tag .to-confirm__label {
-  display: inline;
-  font-size: 0.6875rem;
 }
 
 /* ---------- Header ---------- */
@@ -774,12 +720,6 @@ code {
   transform: rotate(5deg);
 }
 
-.sketch-wrap > .to-confirm--tag {
-  position: absolute;
-  z-index: 3;
-  right: 0.75rem;
-  bottom: 0.75rem;
-}
 
 /* SVG drawing classes */
 .f-teal { fill: var(--teal); }
@@ -1141,13 +1081,6 @@ code {
   color: var(--muted);
 }
 
-.portrait-wrap > .to-confirm--tag {
-  position: absolute;
-  left: 50%;
-  bottom: -0.9rem;
-  transform: translateX(-50%);
-  white-space: nowrap;
-}
 
 .signature {
   font-family: var(--font-hand);
@@ -1550,7 +1483,6 @@ code {
 
 @media print {
   .site-header,
-  .draft-banner,
   .hero__art {
     display: none;
   }
